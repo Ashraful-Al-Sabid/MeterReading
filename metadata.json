@@ -1,0 +1,5 @@
+{
+  "name": "Meter Tracker",
+  "description": "Offline-capable meter reading tracker with cost calculation and history.",
+  "requestFramePermissions": []
+}
